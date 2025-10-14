@@ -18,5 +18,7 @@ function indicesMaiorMenor(arr) {
   };
 }
 
+module.exports = indicesMaiorMenor;
+
 const numeros = [40, 20, 5, 58, 12];
 console.log(indicesMaiorMenor(numeros));

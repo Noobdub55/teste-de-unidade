@@ -9,4 +9,6 @@ function somaMultiplos5ou7(limite) {
   return soma;
 }
 
+module.exports = somaMultiplos5ou7;
+
 console.log(somaMultiplos5ou7(1000));

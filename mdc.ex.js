@@ -8,4 +8,6 @@ function mdc(a, b){
     return a;
 }
 
+module.exports = mdc;
+
 console.log(mdc(80, 6));
