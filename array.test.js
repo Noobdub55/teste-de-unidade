@@ -21,3 +21,5 @@ describe('indicesMaiorMenor', () => {
     expect(indicesMaiorMenor(numeros)).toEqual({ indiceMaior: 0, indiceMenor: 0 });
   });
 });
+
+///
